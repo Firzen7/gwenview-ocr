@@ -1,6 +1,9 @@
-aeed411c6d8e4192bdc66fb6f970a615907ae5cb1d24d22fae6a21b3e402d9b9  debian-13/gwenview_26.07.70+1-ocr_amd64.deb
-59083f30a393e948ebf634a7b6330ba7e57f0b5ad6141c6a862b72cc612317a5  debian-13/gwenview_26.07.70-ocr_amd64.deb
-950bffc18fe50dc4cc6bcecadf45dd8d4c7dc8b866fbf5356ae02d333be418fa  ubuntu-26.04/gwenview_26.07.70+1-ocr_amd64.deb
-e9755cff52315c3d1a27aa2ff4033782382b5766438ac1df9edede4704d2eeec  ubuntu-26.04/gwenview_26.07.70-ocr_amd64.deb
+aeed411c6d8e4192bdc66fb6f970a615907ae5cb1d24d22fae6a21b3e402d9b9  debian-13/debian_gwenview_26.07.70+1-ocr_amd64.deb
+08474ab610b889f14ae06c2b25d6cd50a675057a91c436b802d1798192713271  debian-13/debian_gwenview_26.07.70+2-ocr_amd64.deb
+59083f30a393e948ebf634a7b6330ba7e57f0b5ad6141c6a862b72cc612317a5  debian-13/debian_gwenview_26.07.70-ocr_amd64.deb
+950bffc18fe50dc4cc6bcecadf45dd8d4c7dc8b866fbf5356ae02d333be418fa  ubuntu-26.04/ubuntu_gwenview_26.07.70+1-ocr_amd64.deb
+1425297af4f3a50022a47fc1c602ad473c0fd6568fa6286ab868d9e5bdf50347  ubuntu-26.04/ubuntu_gwenview_26.07.70+2-ocr_amd64.deb
+e9755cff52315c3d1a27aa2ff4033782382b5766438ac1df9edede4704d2eeec  ubuntu-26.04/ubuntu_gwenview_26.07.70-ocr_amd64.deb
 9bd93e1f1e79dec41e5582113457c3be9344ab82e8bb3ff258cd2e709d4fb0ca  source/gwenview_26.07.70+1-ocr_source.tar.xz
+f32d68f9f987d6c944b504afa124d42440e09272c305f3b5f417fd8ca25be4f1  source/gwenview_26.07.70+2-ocr_source.tar.xz
 30380c98ff96154f1e8a287e4dcab7b6eac076dba5223776cebd053a9b7b7e2c  source/gwenview_26.07.70-ocr_source.tar.xz

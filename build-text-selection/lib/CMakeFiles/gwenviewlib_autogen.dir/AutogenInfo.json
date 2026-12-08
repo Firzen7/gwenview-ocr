@@ -812,6 +812,7 @@
 	"MOC_COMPILATION_FILE" : "/home/codex/shared_projects/gwenview-ocr/build-text-selection/lib/gwenviewlib_autogen/mocs_compilation.cpp",
 	"MOC_DEFINITIONS" : 
 	[
+		"GWENVIEW_VERSION_SUFFIX=\"\"",
 		"KCOREADDONS_LIB",
 		"KF_DEPRECATED_WARNINGS_SINCE=0x60000",
 		"KF_DISABLE_DEPRECATED_BEFORE_AND_AT=0x56300",

@@ -29,24 +29,25 @@ This build adds continuous text selection in reading order, optional automatic r
 
 ## Packages
 
-The experimental release is **26.07.70-ocr**. The packages with the licensing notices included use Debian version **4:26.07.70+1-ocr**. Choose the **amd64** package for your distribution. Installing it upgrades an existing Gwenview installation in place.
+The experimental release is **26.07.70-ocr**. The current packages use version **4:26.07.70+2-ocr** and restore fullscreen double-click and panning at 100% zoom outside recognized text. Choose the **amd64** package for your distribution. Installing it upgrades an existing Gwenview installation in place.
 
-- [Debian 13](packages/debian-13/gwenview_26.07.70+1-ocr_amd64.deb)
-- [Ubuntu 26.04](packages/ubuntu-26.04/gwenview_26.07.70+1-ocr_amd64.deb)
-- [Corresponding source for both packages](packages/source/gwenview_26.07.70+1-ocr_source.tar.xz)
+- [Debian 13](packages/debian-13/gwenview_26.07.70+2-ocr_amd64.deb)
+- [Ubuntu 26.04](packages/ubuntu-26.04/gwenview_26.07.70+2-ocr_amd64.deb)
+- [Corresponding source for both packages](packages/source/gwenview_26.07.70+2-ocr_source.tar.xz)
 - [SHA-256 checksums](packages/SHA256SUMS)
 
 From the directory containing the downloaded package, run:
 
 ```bash
-sudo apt install ./gwenview_26.07.70+1-ocr_amd64.deb
+sudo apt install ./gwenview_26.07.70+2-ocr_amd64.deb
 ```
 
 The source archive contains the full modified Gwenview source and Debian build
 files. To rebuild on the target distribution, install the build dependencies
 listed in `debian/control` and run `dpkg-buildpackage -us -uc -b` from the
-extracted source directory. The [original corresponding source](packages/source/gwenview_26.07.70-ocr_source.tar.xz)
-is available for the earlier **4:26.07.70-ocr** packages.
+extracted source directory. Source archives are also available for
+[4:26.07.70+1-ocr](packages/source/gwenview_26.07.70+1-ocr_source.tar.xz) and
+[4:26.07.70-ocr](packages/source/gwenview_26.07.70-ocr_source.tar.xz).
 
 The packages use distribution builds of Tesseract and Leptonica. Their source
 descriptors can be downloaded with `dget -d <descriptor-url>` from `devscripts`.

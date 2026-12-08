@@ -3,6 +3,7 @@ lib/CMakeFiles/gwenviewlib.dir/about.cpp.o: \
  /usr/include/stdc-predef.h \
  /home/codex/shared_projects/gwenview-ocr/gwenview/lib/about.h \
  /home/codex/shared_projects/gwenview-ocr/build-text-selection/lib/gwenviewlib_export.h \
+ /home/codex/shared_projects/gwenview-ocr/build-text-selection/config-gwenview.h \
  /home/codex/shared_projects/gwenview-ocr/build-text-selection/lib/gwenview_version.h \
  /usr/include/KF6/KCoreAddons/KAboutData \
  /usr/include/KF6/KCoreAddons/kaboutdata.h \

@@ -119,6 +119,7 @@ gwenviewlib_autogen/timestamp: \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/exiv2imageloader.h \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/flowlayout.cpp \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/flowlayout.h \
+	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/fullscreenbackground.h \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/fullscreenbar.cpp \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/fullscreenbar.h \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/graphicswidgetfloater.cpp \
@@ -162,6 +163,7 @@ gwenviewlib_autogen/timestamp: \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/mimetypeutils.cpp \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/mimetypeutils.h \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/mimetypeutils_p.h \
+	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/mousewheelbehavior.h \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/mpris2/dbusabstractadaptor.cpp \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/mpris2/dbusabstractadaptor.h \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/mpris2/lockscreenwatcher.cpp \
@@ -208,10 +210,12 @@ gwenviewlib_autogen/timestamp: \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/slidecontainer.h \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/slideshow.cpp \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/slideshow.h \
+	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/sorting.h \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/statusbartoolbutton.cpp \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/statusbartoolbutton.h \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/stylesheetutils.cpp \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/stylesheetutils.h \
+	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/thumbnailactions.h \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/thumbnailgroup.h \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/thumbnailprovider/thumbnailgenerator.cpp \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/thumbnailprovider/thumbnailgenerator.h \
@@ -264,6 +268,7 @@ gwenviewlib_autogen/timestamp: \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/zoomcombobox/zoomcombobox.cpp \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/zoomcombobox/zoomcombobox.h \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/zoomcombobox/zoomcombobox_p.h \
+	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/zoommode.h \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/zoomslider.cpp \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/zoomslider.h \
 	/home/codex/shared_projects/gwenview-ocr/gwenview/lib/zoomwidget.cpp \
@@ -274,6 +279,16 @@ gwenviewlib_autogen/timestamp: \
 	/usr/include/KF6/KCompletion/kcompletion_version.h \
 	/usr/include/KF6/KCompletion/kcompletionbase.h \
 	/usr/include/KF6/KCompletion/klineedit.h \
+	/usr/include/KF6/KConfig/kconfig_version.h \
+	/usr/include/KF6/KConfigCore/kconfig.h \
+	/usr/include/KF6/KConfigCore/kconfigbase.h \
+	/usr/include/KF6/KConfigCore/kconfigconversioncheck_p.h \
+	/usr/include/KF6/KConfigCore/kconfigcore_export.h \
+	/usr/include/KF6/KConfigCore/kconfiggroup.h \
+	/usr/include/KF6/KConfigCore/kcoreconfigskeleton.h \
+	/usr/include/KF6/KConfigCore/ksharedconfig.h \
+	/usr/include/KF6/KConfigGui/kconfiggui_export.h \
+	/usr/include/KF6/KConfigGui/kconfigskeleton.h \
 	/usr/include/KF6/KCoreAddons/KCompositeJob \
 	/usr/include/KF6/KCoreAddons/KJob \
 	/usr/include/KF6/KCoreAddons/KUrlMimeData \
@@ -646,8 +661,11 @@ gwenviewlib_autogen/timestamp: \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QAbstractItemModel \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QAbstractListModel \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QByteArray \
+	/usr/include/x86_64-linux-gnu/qt6/QtCore/QCoreApplication \
+	/usr/include/x86_64-linux-gnu/qt6/QtCore/QDate \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QDateTime \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QDeadlineTimer \
+	/usr/include/x86_64-linux-gnu/qt6/QtCore/QDebug \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QEvent \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QExplicitlySharedDataPointer \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QFile \
@@ -676,12 +694,14 @@ gwenviewlib_autogen/timestamp: \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QSize \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QSizeF \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QSortFilterProxyModel \
+	/usr/include/x86_64-linux-gnu/qt6/QtCore/QStandardPaths \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QString \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QStringList \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QThread \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QTimeLine \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QTimer \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QUrl \
+	/usr/include/x86_64-linux-gnu/qt6/QtCore/QUuid \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QVariant \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QVariantMap \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/QWaitCondition \
@@ -801,6 +821,7 @@ gwenviewlib_autogen/timestamp: \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/qsize.h \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/qsortfilterproxymodel.h \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/qspan.h \
+	/usr/include/x86_64-linux-gnu/qt6/QtCore/qstandardpaths.h \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/qstring.h \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/qstringalgorithms.h \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/qstringbuilder.h \
@@ -843,6 +864,7 @@ gwenviewlib_autogen/timestamp: \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/qtypes.h \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/qurl.h \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/qutf8stringview.h \
+	/usr/include/x86_64-linux-gnu/qt6/QtCore/quuid.h \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/qvariant.h \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/qvariantmap.h \
 	/usr/include/x86_64-linux-gnu/qt6/QtCore/qvarlengtharray.h \
@@ -856,9 +878,11 @@ gwenviewlib_autogen/timestamp: \
 	/usr/include/x86_64-linux-gnu/qt6/QtDBus/qtdbusglobal.h \
 	/usr/include/x86_64-linux-gnu/qt6/QtGui/6.8.2/QtGui/qpa/qplatformnativeinterface.h \
 	/usr/include/x86_64-linux-gnu/qt6/QtGui/QAction \
+	/usr/include/x86_64-linux-gnu/qt6/QtGui/QColor \
 	/usr/include/x86_64-linux-gnu/qt6/QtGui/QDrag \
 	/usr/include/x86_64-linux-gnu/qt6/QtGui/QDragEnterEvent \
 	/usr/include/x86_64-linux-gnu/qt6/QtGui/QDropEvent \
+	/usr/include/x86_64-linux-gnu/qt6/QtGui/QFont \
 	/usr/include/x86_64-linux-gnu/qt6/QtGui/QGuiApplication \
 	/usr/include/x86_64-linux-gnu/qt6/QtGui/QImage \
 	/usr/include/x86_64-linux-gnu/qt6/QtGui/QKeySequence \

@@ -13,3 +13,4 @@
 
 /* Define if you have Tesseract */
 #define HAVE_TESSERACT 1
+#define GWENVIEW_DISTRIBUTION_GPLV3 0

@@ -2,11 +2,24 @@
   /home/codex/shared_projects/gwenview-ocr/build-text-selection/lib/gwenviewlib_autogen/moc_predefs.h \
   /home/codex/shared_projects/gwenview-ocr/build-text-selection/config-gwenview.h \
   /home/codex/shared_projects/gwenview-ocr/build-text-selection/lib/gwenview_lib_debug.h \
+  /home/codex/shared_projects/gwenview-ocr/build-text-selection/lib/gwenviewconfig.h \
   /home/codex/shared_projects/gwenview-ocr/build-text-selection/lib/gwenviewlib_export.h \
+  /home/codex/shared_projects/gwenview-ocr/gwenview/lib/cms/cmsprofile.h \
+  /home/codex/shared_projects/gwenview-ocr/gwenview/lib/document/document.h \
+  /home/codex/shared_projects/gwenview-ocr/gwenview/lib/documentview/abstractimageview.h \
+  /home/codex/shared_projects/gwenview-ocr/gwenview/lib/documentview/documentview.h \
+  /home/codex/shared_projects/gwenview-ocr/gwenview/lib/documentview/rasterimageview.h \
+  /home/codex/shared_projects/gwenview-ocr/gwenview/lib/fullscreenbackground.h \
   /home/codex/shared_projects/gwenview-ocr/gwenview/lib/gvdebug.h \
   /home/codex/shared_projects/gwenview-ocr/gwenview/lib/mimetypeutils.h \
+  /home/codex/shared_projects/gwenview-ocr/gwenview/lib/mousewheelbehavior.h \
+  /home/codex/shared_projects/gwenview-ocr/gwenview/lib/print/printoptionspage.h \
+  /home/codex/shared_projects/gwenview-ocr/gwenview/lib/renderingintent.h \
   /home/codex/shared_projects/gwenview-ocr/gwenview/lib/scrollerutils.h \
   /home/codex/shared_projects/gwenview-ocr/gwenview/lib/semanticinfo/sorteddirmodel.h \
+  /home/codex/shared_projects/gwenview-ocr/gwenview/lib/slideshow.h \
+  /home/codex/shared_projects/gwenview-ocr/gwenview/lib/sorting.h \
+  /home/codex/shared_projects/gwenview-ocr/gwenview/lib/thumbnailactions.h \
   /home/codex/shared_projects/gwenview-ocr/gwenview/lib/thumbnailgroup.h \
   /home/codex/shared_projects/gwenview-ocr/gwenview/lib/thumbnailprovider/thumbnailprovider.h \
   /home/codex/shared_projects/gwenview-ocr/gwenview/lib/thumbnailview/abstractdocumentinfoprovider.h \
@@ -20,6 +33,17 @@
   /home/codex/shared_projects/gwenview-ocr/gwenview/lib/touch/twofingerpan.h \
   /home/codex/shared_projects/gwenview-ocr/gwenview/lib/touch/twofingertap.h \
   /home/codex/shared_projects/gwenview-ocr/gwenview/lib/urlutils.h \
+  /home/codex/shared_projects/gwenview-ocr/gwenview/lib/zoommode.h \
+  /usr/include/KF6/KConfig/kconfig_version.h \
+  /usr/include/KF6/KConfigCore/kconfig.h \
+  /usr/include/KF6/KConfigCore/kconfigbase.h \
+  /usr/include/KF6/KConfigCore/kconfigconversioncheck_p.h \
+  /usr/include/KF6/KConfigCore/kconfigcore_export.h \
+  /usr/include/KF6/KConfigCore/kconfiggroup.h \
+  /usr/include/KF6/KConfigCore/kcoreconfigskeleton.h \
+  /usr/include/KF6/KConfigCore/ksharedconfig.h \
+  /usr/include/KF6/KConfigGui/kconfiggui_export.h \
+  /usr/include/KF6/KConfigGui/kconfigskeleton.h \
   /usr/include/KF6/KCoreAddons/KCompositeJob \
   /usr/include/KF6/KCoreAddons/KJob \
   /usr/include/KF6/KCoreAddons/KUrlMimeData \
@@ -215,6 +239,7 @@
   /usr/include/features-time64.h \
   /usr/include/features.h \
   /usr/include/grp.h \
+  /usr/include/lcms2.h \
   /usr/include/limits.h \
   /usr/include/linux/errno.h \
   /usr/include/linux/falloc.h \
@@ -367,11 +392,17 @@
   /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
   /usr/include/x86_64-linux-gnu/gnu/stubs.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QAbstractItemModel \
+  /usr/include/x86_64-linux-gnu/qt6/QtCore/QByteArray \
+  /usr/include/x86_64-linux-gnu/qt6/QtCore/QCoreApplication \
+  /usr/include/x86_64-linux-gnu/qt6/QtCore/QDate \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QDateTime \
+  /usr/include/x86_64-linux-gnu/qt6/QtCore/QDebug \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QEvent \
+  /usr/include/x86_64-linux-gnu/qt6/QtCore/QExplicitlySharedDataPointer \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QFile \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QFileInfo \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QFlags \
+  /usr/include/x86_64-linux-gnu/qt6/QtCore/QHash \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QList \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QLoggingCategory \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QMap \
@@ -392,11 +423,13 @@
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QSize \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QSizeF \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QSortFilterProxyModel \
+  /usr/include/x86_64-linux-gnu/qt6/QtCore/QStandardPaths \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QString \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QStringList \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QTimeLine \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QTimer \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QUrl \
+  /usr/include/x86_64-linux-gnu/qt6/QtCore/QUuid \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QVariant \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/QtGlobal \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/q20functional.h \
@@ -505,6 +538,7 @@
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qsize.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qsortfilterproxymodel.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qspan.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtCore/qstandardpaths.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qstring.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qstringalgorithms.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qstringbuilder.h \
@@ -544,14 +578,17 @@
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qtypes.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qurl.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qutf8stringview.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtCore/quuid.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qvariant.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qvarlengtharray.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qversiontagging.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qxptype_traits.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qyieldcpu.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtGui/QColor \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/QDrag \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/QDragEnterEvent \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/QDropEvent \
+  /usr/include/x86_64-linux-gnu/qt6/QtGui/QFont \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/QImage \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/QPainter \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/QPixmap \
@@ -577,6 +614,7 @@
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qkeysequence.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qpaintdevice.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qpainter.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtGui/qpainterpath.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qpalette.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qpen.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qpixelformat.h \
@@ -603,10 +641,12 @@
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QApplication \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QGesture \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QGestureRecognizer \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QGraphicsWidget \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QListView \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QScrollBar \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QScroller \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QScrollerProperties \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QWidget \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qabstractitemdelegate.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qabstractitemview.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qabstractscrollarea.h \
@@ -616,6 +656,9 @@
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qframe.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qgesture.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qgesturerecognizer.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qgraphicsitem.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qgraphicslayoutitem.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qgraphicswidget.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qlistview.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qrubberband.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qscrollbar.h \
