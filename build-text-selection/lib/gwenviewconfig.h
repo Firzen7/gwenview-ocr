@@ -1011,6 +1011,34 @@ class GWENVIEWLIB_EXPORT GwenviewConfig : public KConfigSkeleton
     }
 
     /**
+      Set OcrLanguages
+    */
+    static
+    void setOcrLanguages( const QStringList & v )
+    {
+      if (!self()->isOcrLanguagesImmutable())
+        self()->mOcrLanguages = v;
+    }
+
+    /**
+      Get OcrLanguages
+    */
+    static
+    QStringList ocrLanguages()
+    {
+      return self()->mOcrLanguages;
+    }
+
+    /**
+      Is OcrLanguages Immutable
+    */
+    static
+    bool isOcrLanguagesImmutable()
+    {
+      return self()->isImmutable( QStringLiteral( "OcrLanguages" ) );
+    }
+
+    /**
       Set ThumbnailSplitterSizes
     */
     static
@@ -2121,6 +2149,7 @@ class GWENVIEWLIB_EXPORT GwenviewConfig : public KConfigSkeleton
     bool mEnlargeSmallerImages;
     bool mApplyExifOrientation;
     bool mAutomaticOcr;
+    QStringList mOcrLanguages;
     QList<int> mThumbnailSplitterSizes;
     int mAnimationMethod;
     int mZoomMode;

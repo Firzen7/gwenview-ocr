@@ -792,6 +792,7 @@ app/CMakeFiles/gwenview.dir/mainwindow.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QSpinBox \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qspinbox.h \
  /home/codex/shared_projects/gwenview-ocr/build-text-selection/app/ui_imageviewconfigpage.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QVBoxLayout \
  /usr/include/KF6/KWidgetsAddons/kcolorbutton.h \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/documentinfoprovider.h \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/thumbnailview/abstractdocumentinfoprovider.h \
@@ -830,7 +831,6 @@ app/CMakeFiles/gwenview.dir/mainwindow.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QGroupBox \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qgroupbox.h \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QPushButton \
- /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QVBoxLayout \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/document/document.h \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/cms/cmsprofile.h \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/mimetypeutils.h \

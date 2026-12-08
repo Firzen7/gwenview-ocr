@@ -266,6 +266,13 @@ GwenviewConfig::GwenviewConfig( )
   KConfigSkeleton::ItemBool  *itemAutomaticOcr;
   itemAutomaticOcr = new KConfigSkeleton::ItemBool( currentGroup(), QStringLiteral( "AutomaticOcr" ), mAutomaticOcr, false );
   addItem( itemAutomaticOcr, QStringLiteral( "AutomaticOcr" ) );
+  QStringList defaultOcrLanguages;
+  defaultOcrLanguages.append( QString::fromUtf8( "eng" ) );
+  defaultOcrLanguages.append( QString::fromUtf8( "rus" ) );
+
+  KConfigSkeleton::ItemStringList  *itemOcrLanguages;
+  itemOcrLanguages = new KConfigSkeleton::ItemStringList( currentGroup(), QStringLiteral( "OcrLanguages" ), mOcrLanguages, defaultOcrLanguages );
+  addItem( itemOcrLanguages, QStringLiteral( "OcrLanguages" ) );
   QList<int> defaultThumbnailSplitterSizes;
   defaultThumbnailSplitterSizes.append( 350 );
   defaultThumbnailSplitterSizes.append(  100 );

@@ -479,11 +479,29 @@ app/CMakeFiles/gwenview.dir/configdialog.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/qvalidator.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qregularexpression.h \
  /home/codex/shared_projects/gwenview-ocr/build-text-selection/app/ui_imageviewconfigpage.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QVBoxLayout \
  /usr/include/KF6/KWidgetsAddons/kcolorbutton.h \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QPushButton \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qpushbutton.h \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/QFontDatabase \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/qfontdatabase.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QListWidget \
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qlistwidget.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qlistview.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qabstractitemview.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qabstractscrollarea.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qabstractitemmodel.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qitemselectionmodel.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qabstractitemdelegate.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qstyleoption.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qslider.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qstyle.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtabbar.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtabwidget.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qrubberband.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QLocale \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qlocale.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QSignalBlocker \
  /usr/include/KF6/KI18n/KLocalizedString \
  /usr/include/KF6/KI18n/klocalizedstring.h \
  /home/codex/shared_projects/gwenview-ocr/build-text-selection/config-gwenview.h \
@@ -567,6 +585,28 @@ app/CMakeFiles/gwenview.dir/configdialog.cpp.o: \
  /usr/include/lcms2.h \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/print/printoptionspage.h \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/invisiblebuttongroup.h \
+ /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/ocr/ocrtool.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QFutureWatcher \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qfuturewatcher.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qfuture.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qfutureinterface.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qmutex.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qtsan_impl.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qresultstore.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qfuture_impl.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qthreadpool.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qthread.h \
+ /usr/include/c++/14/future /usr/include/c++/14/mutex \
+ /usr/include/c++/14/bits/std_mutex.h \
+ /usr/include/c++/14/bits/unique_lock.h \
+ /usr/include/c++/14/condition_variable \
+ /usr/include/c++/14/bits/atomic_futex.h \
+ /usr/include/c++/14/bits/std_thread.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qrunnable.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qexception.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qpromise.h \
+ /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/documentview/abstractrasterimageviewtool.h \
  /home/codex/shared_projects/gwenview-ocr/build-text-selection/app/gwenview_autogen/include/moc_configdialog.cpp \
  /home/codex/shared_projects/gwenview-ocr/build-text-selection/app/gwenview_autogen/include/../../../../gwenview/app/configdialog.h \
- /usr/include/x86_64-linux-gnu/qt6/QtCore/qtmochelpers.h
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qtmochelpers.h \
+ /home/codex/shared_projects/gwenview-ocr/build-text-selection/app/gwenview_autogen/include/configdialog.moc

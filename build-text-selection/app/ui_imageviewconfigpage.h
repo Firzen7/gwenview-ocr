@@ -20,6 +20,7 @@
 #include <QtWidgets/QRadioButton>
 #include <QtWidgets/QSpacerItem>
 #include <QtWidgets/QSpinBox>
+#include <QtWidgets/QVBoxLayout>
 #include <QtWidgets/QWidget>
 #include "kcolorbutton.h"
 
@@ -92,6 +93,9 @@ public:
     QSpinBox *kcfg_ThumbnailBarRowCount;
     QSpacerItem *horizontalSpacer_14;
     QCheckBox *kcfg_AutomaticOcr;
+    QWidget *ocrLanguagesContainer;
+    QVBoxLayout *ocrLanguagesLayout;
+    QLabel *ocrLanguagesLabel;
     QSpacerItem *verticalSpacer_7;
 
     void setupUi(QWidget *ImageViewConfigPage)
@@ -420,9 +424,22 @@ public:
 
         gridLayout->addWidget(kcfg_AutomaticOcr, 23, 1, 1, 1);
 
+        ocrLanguagesContainer = new QWidget(ImageViewConfigPage);
+        ocrLanguagesContainer->setObjectName("ocrLanguagesContainer");
+        ocrLanguagesLayout = new QVBoxLayout(ocrLanguagesContainer);
+        ocrLanguagesLayout->setObjectName("ocrLanguagesLayout");
+        ocrLanguagesLayout->setContentsMargins(0, 0, 0, 0);
+        ocrLanguagesLabel = new QLabel(ocrLanguagesContainer);
+        ocrLanguagesLabel->setObjectName("ocrLanguagesLabel");
+
+        ocrLanguagesLayout->addWidget(ocrLanguagesLabel);
+
+
+        gridLayout->addWidget(ocrLanguagesContainer, 24, 1, 1, 1);
+
         verticalSpacer_7 = new QSpacerItem(20, 60, QSizePolicy::Policy::Minimum, QSizePolicy::Policy::Expanding);
 
-        gridLayout->addItem(verticalSpacer_7, 24, 1, 1, 1);
+        gridLayout->addItem(verticalSpacer_7, 25, 1, 1, 1);
 
 #if QT_CONFIG(shortcut)
         label_1->setBuddy(surroundingRadioButton);
@@ -478,6 +495,7 @@ public:
         verticalRadioButton->setText(tr2i18n("Vertical", nullptr));
         label_7->setText(tr2i18n("Row count:", nullptr));
         kcfg_AutomaticOcr->setText(tr2i18n("Automatically recognize text in images", nullptr));
+        ocrLanguagesLabel->setText(tr2i18n("OCR languages", "@label:listbox"));
         (void)ImageViewConfigPage;
     } // retranslateUi
 
