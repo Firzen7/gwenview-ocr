@@ -4,6 +4,17 @@ Have you ever used Preview on MacOS, loved it's built-in OCR, and wished that Gw
 
 Gwenview OCR is an experimental build of KDE’s Gwenview image viewer. It uses Tesseract to recognize text locally, so you can select and copy text directly from a photo or screenshot. It supports character-by-character selection across lines, and double-clicking selects a word.
 
+## Key features
+
+- ✅ Intuitive OCR powered text selection
+- ✅ Supports all Tesseract languages
+- ✅ Already recognized texts are cached for speed
+- ✅ Use middle button to paste easily on Linux or use traditional **CTRL+C** and **CTRL+V**
+- ✅ Invoke it using **Shift+O** to stay in control
+- ✅ ...Or enable it for all images in settings - just like Preview on MacOS does it
+
+![Gwenview OCR in action](screenshots/demonstration.png)
+
 ## What it’s based on
 
 The project starts from KDE Gwenview 26.07.70 and builds on **Pavel Bahdanau’s** original contribution, **Feature: Add native text recognition (OCR) tool**, in Gwenview merge request **!375**. Pavel authored the initial Tesseract integration and text selection tool. [Upstream Gwenview](https://invent.kde.org/graphics/gwenview) · [Original merge request](https://invent.kde.org/graphics/gwenview/-/merge_requests/375)
