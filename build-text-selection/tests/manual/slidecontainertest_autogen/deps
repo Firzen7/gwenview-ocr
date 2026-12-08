@@ -1,0 +1,4 @@
+slidecontainertest_autogen/timestamp: \
+	/home/codex/shared_projects/gwenview-ocr/gwenview/tests/manual/CMakeLists.txt \
+	/home/codex/shared_projects/gwenview-ocr/gwenview/tests/manual/slidecontainertest.cpp \
+	/usr/bin/cmake

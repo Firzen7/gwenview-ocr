@@ -1,0 +1,22 @@
+{
+	"BUILD_DIR" : "/home/codex/shared_projects/gwenview-ocr/build-text-selection/app/gwenview_autogen",
+	"CMAKE_BINARY_DIR" : "/home/codex/shared_projects/gwenview-ocr/build-text-selection",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/codex/shared_projects/gwenview-ocr/build-text-selection/app",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/codex/shared_projects/gwenview-ocr/gwenview/app",
+	"CMAKE_SOURCE_DIR" : "/home/codex/shared_projects/gwenview-ocr/gwenview",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/codex/shared_projects/gwenview-ocr/build-text-selection/app/gwenview_autogen/include",
+	"INPUTS" : [ "/home/codex/shared_projects/gwenview-ocr/gwenview/app/gwenviewui.rc" ],
+	"LOCK_FILE" : "/home/codex/shared_projects/gwenview-ocr/build-text-selection/app/CMakeFiles/gwenview_autogen.dir/AutoRcc_gwenview_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "gwenview" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_gwenview.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt6/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/codex/shared_projects/gwenview-ocr/build-text-selection/app/CMakeFiles/gwenview_autogen.dir/AutoRcc_gwenview_EWIEGA46WW_Used.txt",
+	"SOURCE" : "/home/codex/shared_projects/gwenview-ocr/gwenview/app/gwenview.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}
