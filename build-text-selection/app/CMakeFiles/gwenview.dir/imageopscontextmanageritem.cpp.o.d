@@ -409,9 +409,6 @@ app/CMakeFiles/gwenview.dir/imageopscontextmanageritem.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qpointer.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QRect \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qrect.h \
- /usr/include/x86_64-linux-gnu/qt6/QtCore/QTimer \
- /usr/include/x86_64-linux-gnu/qt6/QtCore/qtimer.h \
- /usr/include/x86_64-linux-gnu/qt6/QtCore/qbasictimer.h \
  /usr/include/KF6/KXmlGui/KActionCategory \
  /usr/include/KF6/KXmlGui/kactioncategory.h \
  /usr/include/KF6/KXmlGui/kxmlgui_export.h \
