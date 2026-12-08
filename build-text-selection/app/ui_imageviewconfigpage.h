@@ -91,6 +91,7 @@ public:
     QHBoxLayout *horizontalLayout_14;
     QSpinBox *kcfg_ThumbnailBarRowCount;
     QSpacerItem *horizontalSpacer_14;
+    QCheckBox *kcfg_AutomaticOcr;
     QSpacerItem *verticalSpacer_7;
 
     void setupUi(QWidget *ImageViewConfigPage)
@@ -414,9 +415,14 @@ public:
 
         gridLayout->addLayout(horizontalLayout_14, 22, 1, 1, 1);
 
+        kcfg_AutomaticOcr = new QCheckBox(ImageViewConfigPage);
+        kcfg_AutomaticOcr->setObjectName("kcfg_AutomaticOcr");
+
+        gridLayout->addWidget(kcfg_AutomaticOcr, 23, 1, 1, 1);
+
         verticalSpacer_7 = new QSpacerItem(20, 60, QSizePolicy::Policy::Minimum, QSizePolicy::Policy::Expanding);
 
-        gridLayout->addItem(verticalSpacer_7, 23, 1, 1, 1);
+        gridLayout->addItem(verticalSpacer_7, 24, 1, 1, 1);
 
 #if QT_CONFIG(shortcut)
         label_1->setBuddy(surroundingRadioButton);
@@ -438,6 +444,7 @@ public:
         QWidget::setTabOrder(noAnimationRadioButton, horizontalRadioButton);
         QWidget::setTabOrder(horizontalRadioButton, verticalRadioButton);
         QWidget::setTabOrder(verticalRadioButton, kcfg_ThumbnailBarRowCount);
+        QWidget::setTabOrder(kcfg_ThumbnailBarRowCount, kcfg_AutomaticOcr);
 
         retranslateUi(ImageViewConfigPage);
         QObject::connect(solidColorRadioButton, SIGNAL(toggled(bool)), kcfg_AlphaBackgroundColor, SLOT(setEnabled(bool)));
@@ -470,6 +477,7 @@ public:
         horizontalRadioButton->setText(tr2i18n("Horizontal", nullptr));
         verticalRadioButton->setText(tr2i18n("Vertical", nullptr));
         label_7->setText(tr2i18n("Row count:", nullptr));
+        kcfg_AutomaticOcr->setText(tr2i18n("Automatically recognize text in images", nullptr));
         (void)ImageViewConfigPage;
     } // retranslateUi
 

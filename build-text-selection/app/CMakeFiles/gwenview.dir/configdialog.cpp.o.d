@@ -486,6 +486,7 @@ app/CMakeFiles/gwenview.dir/configdialog.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/qfontdatabase.h \
  /usr/include/KF6/KI18n/KLocalizedString \
  /usr/include/KF6/KI18n/klocalizedstring.h \
+ /home/codex/shared_projects/gwenview-ocr/build-text-selection/config-gwenview.h \
  /home/codex/shared_projects/gwenview-ocr/build-text-selection/lib/gwenviewconfig.h \
  /home/codex/shared_projects/gwenview-ocr/build-text-selection/lib/gwenviewlib_export.h \
  /usr/include/KF6/KConfigGui/kconfigskeleton.h \
@@ -530,7 +531,6 @@ app/CMakeFiles/gwenview.dir/configdialog.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QDebug \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qdebug.h \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/sorting.h \
- /home/codex/shared_projects/gwenview-ocr/build-text-selection/config-gwenview.h \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/zoommode.h \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/slideshow.h \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/thumbnailactions.h \

@@ -983,6 +983,34 @@ class GWENVIEWLIB_EXPORT GwenviewConfig : public KConfigSkeleton
     }
 
     /**
+      Set AutomaticOcr
+    */
+    static
+    void setAutomaticOcr( bool v )
+    {
+      if (!self()->isAutomaticOcrImmutable())
+        self()->mAutomaticOcr = v;
+    }
+
+    /**
+      Get AutomaticOcr
+    */
+    static
+    bool automaticOcr()
+    {
+      return self()->mAutomaticOcr;
+    }
+
+    /**
+      Is AutomaticOcr Immutable
+    */
+    static
+    bool isAutomaticOcrImmutable()
+    {
+      return self()->isImmutable( QStringLiteral( "AutomaticOcr" ) );
+    }
+
+    /**
       Set ThumbnailSplitterSizes
     */
     static
@@ -2092,6 +2120,7 @@ class GWENVIEWLIB_EXPORT GwenviewConfig : public KConfigSkeleton
     int mMouseWheelBehavior;
     bool mEnlargeSmallerImages;
     bool mApplyExifOrientation;
+    bool mAutomaticOcr;
     QList<int> mThumbnailSplitterSizes;
     int mAnimationMethod;
     int mZoomMode;

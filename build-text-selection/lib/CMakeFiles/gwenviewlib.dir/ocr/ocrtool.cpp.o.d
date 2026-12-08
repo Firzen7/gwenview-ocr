@@ -477,6 +477,10 @@ lib/CMakeFiles/gwenviewlib.dir/ocr/ocrtool.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/qpen.h \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/qfontinfo.h \
  /usr/include/x86_64-linux-gnu/qt6/QtGui/qfontmetrics.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QPromise \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qpromise.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QThreadPool \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qthreadpool.h \
  /usr/include/x86_64-linux-gnu/qt6/QtConcurrent/QtConcurrent \
  /usr/include/x86_64-linux-gnu/qt6/QtConcurrent/QtConcurrentDepends \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QtCore \
@@ -676,7 +680,6 @@ lib/CMakeFiles/gwenviewlib.dir/ocr/ocrtool.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qpointer.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qprocess.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qprocessordetection.h \
- /usr/include/x86_64-linux-gnu/qt6/QtCore/qpromise.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qproperty.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qpropertyanimation.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qvariantanimation.h \
@@ -840,7 +843,6 @@ lib/CMakeFiles/gwenviewlib.dir/ocr/ocrtool.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qtextboundaryfinder.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qtextstream.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qthread.h \
- /usr/include/x86_64-linux-gnu/qt6/QtCore/qthreadpool.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qthreadstorage.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qtimeline.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qtimer.h \

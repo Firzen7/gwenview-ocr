@@ -263,6 +263,9 @@ GwenviewConfig::GwenviewConfig( )
   KConfigSkeleton::ItemBool  *itemApplyExifOrientation;
   itemApplyExifOrientation = new KConfigSkeleton::ItemBool( currentGroup(), QStringLiteral( "ApplyExifOrientation" ), mApplyExifOrientation, true );
   addItem( itemApplyExifOrientation, QStringLiteral( "ApplyExifOrientation" ) );
+  KConfigSkeleton::ItemBool  *itemAutomaticOcr;
+  itemAutomaticOcr = new KConfigSkeleton::ItemBool( currentGroup(), QStringLiteral( "AutomaticOcr" ), mAutomaticOcr, false );
+  addItem( itemAutomaticOcr, QStringLiteral( "AutomaticOcr" ) );
   QList<int> defaultThumbnailSplitterSizes;
   defaultThumbnailSplitterSizes.append( 350 );
   defaultThumbnailSplitterSizes.append(  100 );
