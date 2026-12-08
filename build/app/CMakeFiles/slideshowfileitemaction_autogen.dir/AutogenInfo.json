@@ -1,0 +1,162 @@
+{
+	"BUILD_DIR" : "/home/codex/shared_projects/gwenview-ocr/build/app/slideshowfileitemaction_autogen",
+	"CMAKE_BINARY_DIR" : "/home/codex/shared_projects/gwenview-ocr/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/codex/shared_projects/gwenview-ocr/build/app",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/codex/shared_projects/gwenview-ocr/gwenview/app",
+	"CMAKE_EXECUTABLE" : "/usr/bin/cmake",
+	"CMAKE_LIST_FILES" : 
+	[
+		"/home/codex/shared_projects/gwenview-ocr/gwenview/app/CMakeLists.txt",
+		"/usr/share/ECM/modules/ECMQtDeclareLoggingCategory.cpp.in",
+		"/usr/share/ECM/modules/ECMQtDeclareLoggingCategory.h.in",
+		"/usr/share/ECM/modules/ECMQtDeclareLoggingCategory.cpp.in",
+		"/usr/share/ECM/modules/ECMQtDeclareLoggingCategory.h.in",
+		"/home/codex/shared_projects/gwenview-ocr/gwenview/app/org.kde.gwenview.desktop.cmake",
+		"/home/codex/shared_projects/gwenview-ocr/gwenview/app/gwenview.qrc"
+	],
+	"CMAKE_SOURCE_DIR" : "/home/codex/shared_projects/gwenview-ocr/gwenview",
+	"CROSS_CONFIG" : false,
+	"DEP_FILE" : "/home/codex/shared_projects/gwenview-ocr/build/app/slideshowfileitemaction_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "slideshowfileitemaction_autogen/timestamp",
+	"HEADERS" : 
+	[
+		[
+			"/home/codex/shared_projects/gwenview-ocr/gwenview/app/slideshowfileitemaction.h",
+			"Mu",
+			"EWIEGA46WW/moc_slideshowfileitemaction.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "/home/codex/shared_projects/gwenview-ocr/build/app/slideshowfileitemaction_autogen/include",
+	"MOC_COMPILATION_FILE" : "/home/codex/shared_projects/gwenview-ocr/build/app/slideshowfileitemaction_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : 
+	[
+		"KCOREADDONS_LIB",
+		"KF_DEPRECATED_WARNINGS_SINCE=0x60000",
+		"KF_DISABLE_DEPRECATED_BEFORE_AND_AT=0x56300",
+		"KPLUGINFACTORY_PLUGIN_CLASS_INTERNAL_NAME=slideshowfileitemaction_factory",
+		"QT_CORE_LIB",
+		"QT_DBUS_LIB",
+		"QT_DEPRECATED_WARNINGS_SINCE=0x60000",
+		"QT_DISABLE_DEPRECATED_BEFORE=0x50e00",
+		"QT_GUI_LIB",
+		"QT_NETWORK_LIB",
+		"QT_NO_DEBUG",
+		"QT_NO_FOREACH",
+		"QT_NO_URL_CAST_FROM_STRING",
+		"QT_WIDGETS_LIB",
+		"TRANSLATION_DOMAIN=\"gwenview\"",
+		"_GNU_SOURCE",
+		"_LARGEFILE64_SOURCE",
+		"slideshowfileitemaction_EXPORTS"
+	],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		],
+		[
+			"K_PLUGIN_FACTORY_WITH_JSON",
+			"[\n^][ \t]*K_PLUGIN_FACTORY_WITH_JSON[ \t\n]*\\([^,]*,[ \t\n]*\"([^\"]+)\""
+		],
+		[
+			"K_PLUGIN_CLASS_WITH_JSON",
+			"[\n^][ \t]*K_PLUGIN_CLASS_WITH_JSON[ \t\n]*\\([^,]*,[ \t\n]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"/home/codex/shared_projects/gwenview-ocr/build/app",
+		"/home/codex/shared_projects/gwenview-ocr/gwenview/app",
+		"/home/codex/shared_projects/gwenview-ocr/build",
+		"/home/codex/shared_projects/gwenview-ocr/gwenview",
+		"/home/codex/shared_projects/gwenview-ocr/build",
+		"/usr/include/KF6/KI18n",
+		"/usr/include/x86_64-linux-gnu/qt6/QtCore",
+		"/usr/include/x86_64-linux-gnu/qt6",
+		"/usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++",
+		"/usr/include/KF6/KIOWidgets",
+		"/usr/include/KF6/KIOGui",
+		"/usr/include/KF6/KIOCore",
+		"/usr/include/KF6/KIO",
+		"/usr/include/KF6/KCoreAddons",
+		"/usr/include/x86_64-linux-gnu/qt6/QtNetwork",
+		"/usr/include/x86_64-linux-gnu/qt6/QtDBus",
+		"/usr/include/KF6/KConfig",
+		"/usr/include/KF6/KConfigCore",
+		"/usr/include/KF6/KService",
+		"/usr/include/x86_64-linux-gnu/qt6/QtGui",
+		"/usr/include/KF6/KJobWidgets",
+		"/usr/include/x86_64-linux-gnu/qt6/QtWidgets",
+		"/usr/include/KF6/Solid",
+		"/usr/include/KF6/KCompletion",
+		"/usr/include/KF6/KWidgetsAddons",
+		"/usr/include/KF6/KNotifications",
+		"/usr/include",
+		"/usr/include/c++/14",
+		"/usr/include/x86_64-linux-gnu/c++/14",
+		"/usr/include/c++/14/backward",
+		"/usr/lib/gcc/x86_64-linux-gnu/14/include",
+		"/usr/local/include",
+		"/usr/include/x86_64-linux-gnu"
+	],
+	"MOC_MACRO_NAMES" : 
+	[
+		"Q_OBJECT",
+		"Q_GADGET",
+		"Q_NAMESPACE",
+		"Q_NAMESPACE_EXPORT",
+		"Q_GADGET_EXPORT",
+		"Q_ENUM_NS",
+		"K_PLUGIN_FACTORY",
+		"K_PLUGIN_CLASS",
+		"K_PLUGIN_FACTORY_WITH_JSON",
+		"K_PLUGIN_CLASS_WITH_JSON"
+	],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"/usr/bin/c++",
+		"-std=gnu++14",
+		"-dM",
+		"-E",
+		"-c",
+		"/usr/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "/home/codex/shared_projects/gwenview-ocr/build/app/slideshowfileitemaction_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : 
+	[
+		"/home/codex/shared_projects/gwenview-ocr/build/app/gwenview_autogen/EWIEGA46WW/qrc_gwenview.cpp",
+		"/home/codex/shared_projects/gwenview-ocr/build/app/gwenview_autogen/mocs_compilation.cpp",
+		"/home/codex/shared_projects/gwenview-ocr/build/app/ui_advancedconfigpage.h",
+		"/home/codex/shared_projects/gwenview-ocr/build/app/ui_browsemainpage.h",
+		"/home/codex/shared_projects/gwenview-ocr/build/app/ui_fullscreenconfigwidget.h",
+		"/home/codex/shared_projects/gwenview-ocr/build/app/ui_generalconfigpage.h",
+		"/home/codex/shared_projects/gwenview-ocr/build/app/ui_imageviewconfigpage.h",
+		"/home/codex/shared_projects/gwenview-ocr/build/app/ui_renamedialog.h",
+		"/home/codex/shared_projects/gwenview-ocr/build/app/ui_semanticinfodialog.h",
+		"/home/codex/shared_projects/gwenview-ocr/build/app/ui_startmainpage.h"
+	],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 12,
+	"PARSE_CACHE_FILE" : "/home/codex/shared_projects/gwenview-ocr/build/app/CMakeFiles/slideshowfileitemaction_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "/usr/lib/qt6/libexec/moc",
+	"QT_UIC_EXECUTABLE" : "",
+	"QT_VERSION_MAJOR" : 6,
+	"QT_VERSION_MINOR" : 8,
+	"SETTINGS_FILE" : "/home/codex/shared_projects/gwenview-ocr/build/app/CMakeFiles/slideshowfileitemaction_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"/home/codex/shared_projects/gwenview-ocr/gwenview/app/slideshowfileitemaction.cpp",
+			"Mu",
+			null
+		]
+	],
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

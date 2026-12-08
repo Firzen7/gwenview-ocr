@@ -1,0 +1,485 @@
+Start testing: Dec 08 09:36 CET
+----------------------------------------------------------
+1/15 Testing: appstreamtest
+1/15 Test: appstreamtest
+Command: "/usr/bin/cmake" "-DAPPSTREAMCLI=/usr/bin/appstreamcli" "-DINSTALL_FILES=/home/codex/shared_projects/gwenview-ocr/build/install_manifest.txt" "-P" "/usr/share/ECM/kde-modules/appstreamtest.cmake"
+Directory: /home/codex/shared_projects/gwenview-ocr/build
+"appstreamtest" start time: Dec 08 09:36 CET
+Output:
+----------------------------------------------------------
+-- ✔ Validation was successful.
+
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"appstreamtest" end time: Dec 08 09:36 CET
+"appstreamtest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/15 Testing: transformimageoperationtest
+2/15 Test: transformimageoperationtest
+Command: "/home/codex/shared_projects/gwenview-ocr/build/bin/transformimageoperationtest"
+Directory: /home/codex/shared_projects/gwenview-ocr/build/tests/auto
+"transformimageoperationtest" start time: Dec 08 09:36 CET
+Output:
+----------------------------------------------------------
+********* Start testing of TransformImageOperationTest *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : TransformImageOperationTest::initTestCase()
+PASS   : TransformImageOperationTest::testRotate90()
+PASS   : TransformImageOperationTest::cleanupTestCase()
+Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 29ms
+********* Finished testing of TransformImageOperationTest *********
+<end of output>
+Test time =   0.18 sec
+----------------------------------------------------------
+Test Passed.
+"transformimageoperationtest" end time: Dec 08 09:36 CET
+"transformimageoperationtest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/15 Testing: jpegcontenttest
+3/15 Test: jpegcontenttest
+Command: "/home/codex/shared_projects/gwenview-ocr/build/bin/jpegcontenttest"
+Directory: /home/codex/shared_projects/gwenview-ocr/build/tests/auto
+"jpegcontenttest" start time: Dec 08 09:36 CET
+Output:
+----------------------------------------------------------
+********* Start testing of JpegContentTest *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : JpegContentTest::initTestCase()
+PASS   : JpegContentTest::testReadInfo()
+PASS   : JpegContentTest::testThumbnail()
+PASS   : JpegContentTest::testResetOrientation()
+PASS   : JpegContentTest::testTransform()
+PASS   : JpegContentTest::testSetComment()
+PASS   : JpegContentTest::testMultipleRotations()
+QWARN  : JpegContentTest::testLoadTruncated() # Next function should output errors about incomplete image
+QWARN  : JpegContentTest::testLoadTruncated() org.kde.kdegraphics.gwenview.lib: Image is incomplete
+Corrupt JPEG data: premature end of data segment
+QWARN  : JpegContentTest::testLoadTruncated() #
+PASS   : JpegContentTest::testLoadTruncated()
+PASS   : JpegContentTest::testRawData()
+PASS   : JpegContentTest::testSetImage()
+PASS   : JpegContentTest::cleanupTestCase()
+Totals: 11 passed, 0 failed, 0 skipped, 0 blacklisted, 11ms
+********* Finished testing of JpegContentTest *********
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Passed.
+"jpegcontenttest" end time: Dec 08 09:36 CET
+"jpegcontenttest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/15 Testing: thumbnailprovidertest
+4/15 Test: thumbnailprovidertest
+Command: "/home/codex/shared_projects/gwenview-ocr/build/bin/thumbnailprovidertest"
+Directory: /home/codex/shared_projects/gwenview-ocr/build/tests/auto
+"thumbnailprovidertest" start time: Dec 08 09:36 CET
+Output:
+----------------------------------------------------------
+********* Start testing of ThumbnailProviderTest *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : ThumbnailProviderTest::initTestCase()
+QWARN  : ThumbnailProviderTest::testLoadLocal() kf.kio.widgets: Failed to check which JobView API is supported "The name org.kde.kuiserver was not provided by any .service files"
+QWARN  : ThumbnailProviderTest::testLoadLocal() QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-codex'
+QDEBUG : ThumbnailProviderTest::testLoadLocal() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/orient6.jpg") to QUrl("file:///home/codex/shared_projects/gwenview-ocr/build/tests/auto/sandbox/orient6.jpg") mode= 436
+QDEBUG : ThumbnailProviderTest::testLoadLocal() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/orient6-small.jpg") to QUrl("file:///home/codex/shared_projects/gwenview-ocr/build/tests/auto/sandbox/orient6-small.jpg") mode= 436
+PASS   : ThumbnailProviderTest::testLoadLocal()
+QDEBUG : ThumbnailProviderTest::testLoadRemote() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/orient6.jpg") to QUrl("file:///home/codex/shared_projects/gwenview-ocr/build/tests/auto/sandbox/orient6.jpg") mode= 436
+QDEBUG : ThumbnailProviderTest::testLoadRemote() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/orient6-small.jpg") to QUrl("file:///home/codex/shared_projects/gwenview-ocr/build/tests/auto/sandbox/orient6-small.jpg") mode= 436
+QWARN  : ThumbnailProviderTest::testLoadRemote() Environment variable GV_REMOTE_TESTS_BASE_URL not set: remote tests disabled
+SKIP   : ThumbnailProviderTest::testLoadRemote() Not running this test: failed to setup remote test dir.
+   Loc: [/home/codex/shared_projects/gwenview-ocr/gwenview/tests/auto/thumbnailprovidertest.cpp(241)]
+QDEBUG : ThumbnailProviderTest::testUseEmbeddedOrNot() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/orient6.jpg") to QUrl("file:///home/codex/shared_projects/gwenview-ocr/build/tests/auto/sandbox/orient6.jpg") mode= 436
+QDEBUG : ThumbnailProviderTest::testUseEmbeddedOrNot() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/orient6-small.jpg") to QUrl("file:///home/codex/shared_projects/gwenview-ocr/build/tests/auto/sandbox/orient6-small.jpg") mode= 436
+QDEBUG : ThumbnailProviderTest::testUseEmbeddedOrNot() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/embedded-thumbnail.jpg") to QUrl("file:///home/codex/shared_projects/gwenview-ocr/build/tests/auto/sandbox/embedded-thumbnail.jpg") mode= 436
+PASS   : ThumbnailProviderTest::testUseEmbeddedOrNot()
+QDEBUG : ThumbnailProviderTest::testRemoveItemsWhileGenerating() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/orient6.jpg") to QUrl("file:///home/codex/shared_projects/gwenview-ocr/build/tests/auto/sandbox/orient6.jpg") mode= 436
+QDEBUG : ThumbnailProviderTest::testRemoveItemsWhileGenerating() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/orient6-small.jpg") to QUrl("file:///home/codex/shared_projects/gwenview-ocr/build/tests/auto/sandbox/orient6-small.jpg") mode= 436
+PASS   : ThumbnailProviderTest::testRemoveItemsWhileGenerating()
+PASS   : ThumbnailProviderTest::cleanupTestCase()
+Totals: 5 passed, 0 failed, 1 skipped, 0 blacklisted, 186ms
+********* Finished testing of ThumbnailProviderTest *********
+<end of output>
+Test time =   0.32 sec
+----------------------------------------------------------
+Test Passed.
+"thumbnailprovidertest" end time: Dec 08 09:36 CET
+"thumbnailprovidertest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/15 Testing: timeutilstest
+5/15 Test: timeutilstest
+Command: "/home/codex/shared_projects/gwenview-ocr/build/bin/timeutilstest"
+Directory: /home/codex/shared_projects/gwenview-ocr/build/tests/auto
+"timeutilstest" start time: Dec 08 09:36 CET
+Output:
+----------------------------------------------------------
+********* Start testing of TimeUtilsTest *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : TimeUtilsTest::initTestCase()
+PASS   : TimeUtilsTest::testBasic(date/exif-datetimeoriginal.jpg)
+PASS   : TimeUtilsTest::testBasic(date/exif-datetime-only.jpg)
+PASS   : TimeUtilsTest::testBasic(test.png)
+PASS   : TimeUtilsTest::testCache()
+PASS   : TimeUtilsTest::cleanupTestCase()
+Totals: 6 passed, 0 failed, 0 skipped, 0 blacklisted, 1203ms
+********* Finished testing of TimeUtilsTest *********
+<end of output>
+Test time =   1.34 sec
+----------------------------------------------------------
+Test Passed.
+"timeutilstest" end time: Dec 08 09:36 CET
+"timeutilstest" time elapsed: 00:00:01
+----------------------------------------------------------
+
+6/15 Testing: placetreemodeltest
+6/15 Test: placetreemodeltest
+Command: "/home/codex/shared_projects/gwenview-ocr/build/bin/placetreemodeltest"
+Directory: /home/codex/shared_projects/gwenview-ocr/build/tests/auto
+"placetreemodeltest" start time: Dec 08 09:36 CET
+Output:
+----------------------------------------------------------
+********* Start testing of PlaceTreeModelTest *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : PlaceTreeModelTest::initTestCase()
+FAIL!  : PlaceTreeModelTest::testListPlaces() Compared values are not the same
+   Actual   (model.rowCount()): 7
+   Expected (8)               : 8
+   Loc: [/home/codex/shared_projects/gwenview-ocr/gwenview/tests/auto/placetreemodeltest.cpp(126)]
+QWARN  : PlaceTreeModelTest::testListUrl1() kf.kio.widgets: Failed to check which JobView API is supported "The name org.kde.kuiserver was not provided by any .service files"
+QWARN  : PlaceTreeModelTest::testListUrl1() QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-codex'
+QWARN  : PlaceTreeModelTest::testListUrl1() QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-codex'
+PASS   : PlaceTreeModelTest::testListUrl1()
+PASS   : PlaceTreeModelTest::cleanupTestCase()
+Totals: 3 passed, 1 failed, 0 skipped, 0 blacklisted, 1071ms
+********* Finished testing of PlaceTreeModelTest *********
+<end of output>
+Test time =   1.21 sec
+----------------------------------------------------------
+Test Failed.
+"placetreemodeltest" end time: Dec 08 09:36 CET
+"placetreemodeltest" time elapsed: 00:00:01
+----------------------------------------------------------
+
+7/15 Testing: urlutilstest
+7/15 Test: urlutilstest
+Command: "/home/codex/shared_projects/gwenview-ocr/build/bin/urlutilstest"
+Directory: /home/codex/shared_projects/gwenview-ocr/build/tests/auto
+"urlutilstest" start time: Dec 08 09:36 CET
+Output:
+----------------------------------------------------------
+********* Start testing of UrlUtilsTest *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : UrlUtilsTest::initTestCase()
+PASS   : UrlUtilsTest::testFixUserEnteredUrl(http://example.com)
+PASS   : UrlUtilsTest::testFixUserEnteredUrl(file:///home/codex/shared_projects/gwenview-ocr/build/tests/auto/example.zip)
+PASS   : UrlUtilsTest::testFixUserEnteredUrl(file:///home/codex/shared_projects/gwenview-ocr/build/tests/auto/example.cbz)
+PASS   : UrlUtilsTest::testFixUserEnteredUrl(file:///home/codex/shared_projects/gwenview-ocr/build/tests/auto/example.jpg)
+PASS   : UrlUtilsTest::testFixUserEnteredUrl(file:///home/codex/shared_projects/gwenview-ocr/build/tests/auto/example.svgz)
+PASS   : UrlUtilsTest::cleanupTestCase()
+Totals: 7 passed, 0 failed, 0 skipped, 0 blacklisted, 24ms
+********* Finished testing of UrlUtilsTest *********
+<end of output>
+Test time =   0.16 sec
+----------------------------------------------------------
+Test Passed.
+"urlutilstest" end time: Dec 08 09:36 CET
+"urlutilstest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/15 Testing: historymodeltest
+8/15 Test: historymodeltest
+Command: "/home/codex/shared_projects/gwenview-ocr/build/bin/historymodeltest"
+Directory: /home/codex/shared_projects/gwenview-ocr/build/tests/auto
+"historymodeltest" start time: Dec 08 09:36 CET
+Output:
+----------------------------------------------------------
+********* Start testing of HistoryModelTest *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : HistoryModelTest::initTestCase()
+PASS   : HistoryModelTest::testAddUrl()
+PASS   : HistoryModelTest::testGarbageCollect()
+PASS   : HistoryModelTest::testRemoveRows()
+PASS   : HistoryModelTest::cleanupTestCase()
+Totals: 5 passed, 0 failed, 0 skipped, 0 blacklisted, 3ms
+********* Finished testing of HistoryModelTest *********
+<end of output>
+Test time =   0.14 sec
+----------------------------------------------------------
+Test Passed.
+"historymodeltest" end time: Dec 08 09:36 CET
+"historymodeltest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/15 Testing: importertest
+9/15 Test: importertest
+Command: "/home/codex/shared_projects/gwenview-ocr/build/bin/importertest"
+Directory: /home/codex/shared_projects/gwenview-ocr/build/tests/auto
+"importertest" start time: Dec 08 09:36 CET
+Output:
+----------------------------------------------------------
+********* Start testing of ImporterTest *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : ImporterTest::initTestCase()
+QWARN  : ImporterTest::testContentsAreIdentical() kf.kio.widgets: Failed to check which JobView API is supported "The name org.kde.kuiserver was not provided by any .service files"
+QWARN  : ImporterTest::testContentsAreIdentical() kf.kio.core: Url QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0001.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testContentsAreIdentical() kf.kio.core: Url QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0002.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testContentsAreIdentical() kf.kio.core: Url QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0001.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testContentsAreIdentical() kf.kio.core: Url QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0001.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testContentsAreIdentical() kf.kio.core: Url QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0001.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testContentsAreIdentical() kf.kio.core: Url QUrl("file:///home/codex/shared_projects/gwenview-ocr/build/tests/auto/foo") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testContentsAreIdentical() kf.kio.core: Url QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0001.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testContentsAreIdentical() kf.kio.core: Url QUrl("file:///home/codex/shared_projects/gwenview-ocr/build/tests/auto/foo") already represents a local file, cancelling job.
+PASS   : ImporterTest::testContentsAreIdentical()
+QWARN  : ImporterTest::testSuccessfulImport() QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-codex'
+QWARN  : ImporterTest::testSuccessfulImport() qt.core.qobject.connect: QObject::connect: No such signal KIO::CopyJob::percent(KJob *, ulong)
+QDEBUG : ImporterTest::testSuccessfulImport() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0001.jpg") to QUrl("file:///tmp/importertest-okWekd/foo/.gwenview_importer-gVdNsv/pict0001.jpg") mode= 436
+QWARN  : ImporterTest::testSuccessfulImport() qt.core.qobject.connect: QObject::connect: No such signal KIO::CopyJob::percent(KJob *, ulong)
+QDEBUG : ImporterTest::testSuccessfulImport() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0002.jpg") to QUrl("file:///tmp/importertest-okWekd/foo/.gwenview_importer-gVdNsv/pict0002.jpg") mode= 436
+QWARN  : ImporterTest::testSuccessfulImport() qt.core.qobject.connect: QObject::connect: No such signal KIO::CopyJob::percent(KJob *, ulong)
+QDEBUG : ImporterTest::testSuccessfulImport() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0003.jpg") to QUrl("file:///tmp/importertest-okWekd/foo/.gwenview_importer-gVdNsv/pict0003.jpg") mode= 436
+QWARN  : ImporterTest::testSuccessfulImport() kf.kio.core: Url QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0001.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testSuccessfulImport() kf.kio.core: Url QUrl("file:///tmp/importertest-okWekd/foo/pict0001.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testSuccessfulImport() kf.kio.core: Url QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0002.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testSuccessfulImport() kf.kio.core: Url QUrl("file:///tmp/importertest-okWekd/foo/pict0002.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testSuccessfulImport() kf.kio.core: Url QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0003.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testSuccessfulImport() kf.kio.core: Url QUrl("file:///tmp/importertest-okWekd/foo/pict0003.jpg") already represents a local file, cancelling job.
+PASS   : ImporterTest::testSuccessfulImport()
+QWARN  : ImporterTest::testSuccessfulImportRemote() Environment variable GV_REMOTE_TESTS_BASE_URL not set: remote tests disabled
+SKIP   : ImporterTest::testSuccessfulImportRemote() Not running this test: failed to setup remote test dir.
+   Loc: [/home/codex/shared_projects/gwenview-ocr/gwenview/tests/auto/importertest.cpp(113)]
+QWARN  : ImporterTest::testAutoRenameFormat() qt.core.qobject.connect: QObject::connect: No such signal KIO::CopyJob::percent(KJob *, ulong)
+QDEBUG : ImporterTest::testAutoRenameFormat() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0001.jpg") to QUrl("file:///tmp/importertest-OtOGcp/foo/.gwenview_importer-XkojGh/pict0001.jpg") mode= 436
+QWARN  : ImporterTest::testAutoRenameFormat() qt.core.qobject.connect: QObject::connect: No such signal KIO::CopyJob::percent(KJob *, ulong)
+QDEBUG : ImporterTest::testAutoRenameFormat() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0002.jpg") to QUrl("file:///tmp/importertest-OtOGcp/foo/.gwenview_importer-XkojGh/pict0002.jpg") mode= 436
+QWARN  : ImporterTest::testAutoRenameFormat() qt.core.qobject.connect: QObject::connect: No such signal KIO::CopyJob::percent(KJob *, ulong)
+QDEBUG : ImporterTest::testAutoRenameFormat() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0003.jpg") to QUrl("file:///tmp/importertest-OtOGcp/foo/.gwenview_importer-XkojGh/pict0003.jpg") mode= 436
+QWARN  : ImporterTest::testAutoRenameFormat() kf.kio.core: Url QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0001.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testAutoRenameFormat() kf.kio.core: Url QUrl("file:///tmp/importertest-OtOGcp/foo/1979-02-23_10-20-00.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testAutoRenameFormat() kf.kio.core: Url QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0002.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testAutoRenameFormat() kf.kio.core: Url QUrl("file:///tmp/importertest-OtOGcp/foo/2006-04-01_11-30-15.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testAutoRenameFormat() kf.kio.core: Url QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0003.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testAutoRenameFormat() kf.kio.core: Url QUrl("file:///tmp/importertest-OtOGcp/foo/2009-10-01_21-15-27.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testAutoRenameFormat() qt.core.qobject.connect: QObject::connect: No such signal KIO::CopyJob::percent(KJob *, ulong)
+QDEBUG : ImporterTest::testAutoRenameFormat() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0001.jpg") to QUrl("file:///tmp/importertest-OtOGcp/foo/.gwenview_importer-EGDzDe/pict0001.jpg") mode= 436
+QWARN  : ImporterTest::testAutoRenameFormat() qt.core.qobject.connect: QObject::connect: No such signal KIO::CopyJob::percent(KJob *, ulong)
+QDEBUG : ImporterTest::testAutoRenameFormat() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0002.jpg") to QUrl("file:///tmp/importertest-OtOGcp/foo/.gwenview_importer-EGDzDe/pict0002.jpg") mode= 436
+QWARN  : ImporterTest::testAutoRenameFormat() qt.core.qobject.connect: QObject::connect: No such signal KIO::CopyJob::percent(KJob *, ulong)
+QDEBUG : ImporterTest::testAutoRenameFormat() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0003.jpg") to QUrl("file:///tmp/importertest-OtOGcp/foo/.gwenview_importer-EGDzDe/pict0003.jpg") mode= 436
+QWARN  : ImporterTest::testAutoRenameFormat() kf.kio.core: Url QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0001.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testAutoRenameFormat() kf.kio.core: Url QUrl("file:///tmp/importertest-OtOGcp/foo/1979-02-23/10-20-00.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testAutoRenameFormat() kf.kio.core: Url QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0002.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testAutoRenameFormat() kf.kio.core: Url QUrl("file:///tmp/importertest-OtOGcp/foo/2006-04-01/11-30-15.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testAutoRenameFormat() kf.kio.core: Url QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0003.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testAutoRenameFormat() kf.kio.core: Url QUrl("file:///tmp/importertest-OtOGcp/foo/2009-10-01/21-15-27.jpg") already represents a local file, cancelling job.
+PASS   : ImporterTest::testAutoRenameFormat()
+QWARN  : ImporterTest::testReadOnlyDestination() kf.i18n: KLocalizedString: Domain is not set for this string, translation will not work. Please see https://api.kde.org/frameworks/ki18n/html/prg_guide.html msgid: "Could not create destination folder." msgid_plural: "" msgctxt: ""
+QWARN  : ImporterTest::testReadOnlyDestination() org.kde.kdegraphics.gwenview.importer: Could not create import dir
+PASS   : ImporterTest::testReadOnlyDestination()
+QWARN  : ImporterTest::testFileNameFormater() Duplicate data tag "PICT0001.JPG" - please rename.
+QWARN  : ImporterTest::testFileNameFormater() Duplicate data tag "PICT0001.JPG" - please rename.
+QWARN  : ImporterTest::testFileNameFormater() Duplicate data tag "PICT0001.JPG" - please rename.
+QWARN  : ImporterTest::testFileNameFormater() Duplicate data tag "PICT0001.JPG" - please rename.
+PASS   : ImporterTest::testFileNameFormater(PICT0001.JPG)
+PASS   : ImporterTest::testFileNameFormater(PICT0001.JPG)
+PASS   : ImporterTest::testFileNameFormater(2009.10.24.JPG)
+PASS   : ImporterTest::testFileNameFormater(PICT0001.JPG)
+PASS   : ImporterTest::testFileNameFormater(PICT0001.JPG)
+PASS   : ImporterTest::testFileNameFormater(iLikeCurlies)
+PASS   : ImporterTest::testFileNameFormater(UnknownKeyword)
+PASS   : ImporterTest::testFileNameFormater(MissingClosingCurly)
+PASS   : ImporterTest::testFileNameFormater(PICT0001.JPG)
+QWARN  : ImporterTest::testSkippedUrlList() qt.core.qobject.connect: QObject::connect: No such signal KIO::CopyJob::percent(KJob *, ulong)
+QDEBUG : ImporterTest::testSkippedUrlList() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0001.jpg") to QUrl("file:///tmp/importertest-RgmyrM/foo/.gwenview_importer-OlGIGo/pict0001.jpg") mode= 436
+QWARN  : ImporterTest::testSkippedUrlList() qt.core.qobject.connect: QObject::connect: No such signal KIO::CopyJob::percent(KJob *, ulong)
+QDEBUG : ImporterTest::testSkippedUrlList() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0001.jpg") to QUrl("file:///tmp/importertest-RgmyrM/foo/.gwenview_importer-vqVdKx/pict0001.jpg") mode= 436
+QWARN  : ImporterTest::testSkippedUrlList() kf.kio.core: Url QUrl("file:///tmp/importertest-RgmyrM/foo/.gwenview_importer-vqVdKx/pict0001.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testSkippedUrlList() kf.kio.core: Url QUrl("file:///tmp/importertest-RgmyrM/foo/pict0001.jpg") already represents a local file, cancelling job.
+QWARN  : ImporterTest::testSkippedUrlList() qt.core.qobject.connect: QObject::connect: No such signal KIO::CopyJob::percent(KJob *, ulong)
+QWARN  : ImporterTest::testSkippedUrlList() QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-codex'
+QDEBUG : ImporterTest::testSkippedUrlList() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0002.jpg") to QUrl("file:///tmp/importertest-RgmyrM/foo/.gwenview_importer-vqVdKx/pict0002.jpg") mode= 436
+QWARN  : ImporterTest::testSkippedUrlList() qt.core.qobject.connect: QObject::connect: No such signal KIO::CopyJob::percent(KJob *, ulong)
+QDEBUG : ImporterTest::testSkippedUrlList() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0003.jpg") to QUrl("file:///tmp/importertest-RgmyrM/foo/.gwenview_importer-vqVdKx/pict0003.jpg") mode= 436
+PASS   : ImporterTest::testSkippedUrlList()
+QWARN  : ImporterTest::testRenamedCount() qt.core.qobject.connect: QObject::connect: No such signal KIO::CopyJob::percent(KJob *, ulong)
+QDEBUG : ImporterTest::testRenamedCount() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0001.jpg") to QUrl("file:///tmp/importertest-cwQyKS/foo/.gwenview_importer-gyulnA/pict0001.jpg") mode= 436
+QWARN  : ImporterTest::testRenamedCount() qt.core.qobject.connect: QObject::connect: No such signal KIO::CopyJob::percent(KJob *, ulong)
+QDEBUG : ImporterTest::testRenamedCount() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0001.jpg") to QUrl("file:///tmp/importertest-cwQyKS/foo/.gwenview_importer-dCRxwb/pict0001.jpg") mode= 436
+QWARN  : ImporterTest::testRenamedCount() qt.core.qobject.connect: QObject::connect: No such signal KIO::CopyJob::percent(KJob *, ulong)
+QDEBUG : ImporterTest::testRenamedCount() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0002.jpg") to QUrl("file:///tmp/importertest-cwQyKS/foo/.gwenview_importer-dCRxwb/pict0002.jpg") mode= 436
+QWARN  : ImporterTest::testRenamedCount() qt.core.qobject.connect: QObject::connect: No such signal KIO::CopyJob::percent(KJob *, ulong)
+QDEBUG : ImporterTest::testRenamedCount() kf.kio.workers.file: copy() QUrl("file:///home/codex/shared_projects/gwenview-ocr/gwenview/tests/data/import/pict0003.jpg") to QUrl("file:///tmp/importertest-cwQyKS/foo/.gwenview_importer-dCRxwb/pict0003.jpg") mode= 436
+PASS   : ImporterTest::testRenamedCount()
+PASS   : ImporterTest::cleanupTestCase()
+Totals: 17 passed, 0 failed, 1 skipped, 0 blacklisted, 105ms
+********* Finished testing of ImporterTest *********
+<end of output>
+Test time =   0.23 sec
+----------------------------------------------------------
+Test Passed.
+"importertest" end time: Dec 08 09:36 CET
+"importertest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/15 Testing: sorteddirmodeltest
+10/15 Test: sorteddirmodeltest
+Command: "/home/codex/shared_projects/gwenview-ocr/build/bin/sorteddirmodeltest"
+Directory: /home/codex/shared_projects/gwenview-ocr/build/tests/auto
+"sorteddirmodeltest" start time: Dec 08 09:36 CET
+Output:
+----------------------------------------------------------
+********* Start testing of SortedDirModelTest *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : SortedDirModelTest::initTestCase()
+QWARN  : SortedDirModelTest::testHasDocuments(empty_dir) QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-codex'
+PASS   : SortedDirModelTest::testHasDocuments(empty_dir)
+PASS   : SortedDirModelTest::testHasDocuments(dirs_only)
+PASS   : SortedDirModelTest::testHasDocuments(dirs_and_docs)
+PASS   : SortedDirModelTest::testHasDocuments(docs_only)
+PASS   : SortedDirModelTest::cleanupTestCase()
+Totals: 6 passed, 0 failed, 0 skipped, 0 blacklisted, 25ms
+********* Finished testing of SortedDirModelTest *********
+<end of output>
+Test time =   0.16 sec
+----------------------------------------------------------
+Test Passed.
+"sorteddirmodeltest" end time: Dec 08 09:36 CET
+"sorteddirmodeltest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/15 Testing: slidecontainerautotest
+11/15 Test: slidecontainerautotest
+Command: "/home/codex/shared_projects/gwenview-ocr/build/bin/slidecontainerautotest"
+Directory: /home/codex/shared_projects/gwenview-ocr/build/tests/auto
+"slidecontainerautotest" start time: Dec 08 09:36 CET
+Output:
+----------------------------------------------------------
+********* Start testing of SlideContainerAutoTest *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : SlideContainerAutoTest::initTestCase()
+PASS   : SlideContainerAutoTest::testInit()
+PASS   : SlideContainerAutoTest::testSlideIn()
+PASS   : SlideContainerAutoTest::testSlideOut()
+PASS   : SlideContainerAutoTest::testSlideInDeleteSlideOut()
+PASS   : SlideContainerAutoTest::testHiddenContentResize()
+PASS   : SlideContainerAutoTest::cleanupTestCase()
+Totals: 7 passed, 0 failed, 0 skipped, 0 blacklisted, 2532ms
+********* Finished testing of SlideContainerAutoTest *********
+<end of output>
+Test time =   2.65 sec
+----------------------------------------------------------
+Test Passed.
+"slidecontainerautotest" end time: Dec 08 09:36 CET
+"slidecontainerautotest" time elapsed: 00:00:02
+----------------------------------------------------------
+
+12/15 Testing: imagemetainfomodeltest
+12/15 Test: imagemetainfomodeltest
+Command: "/home/codex/shared_projects/gwenview-ocr/build/bin/imagemetainfomodeltest"
+Directory: /home/codex/shared_projects/gwenview-ocr/build/tests/auto
+"imagemetainfomodeltest" start time: Dec 08 09:36 CET
+Output:
+----------------------------------------------------------
+********* Start testing of ImageMetaInfoModelTest *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : ImageMetaInfoModelTest::initTestCase()
+QWARN  : ImageMetaInfoModelTest::testCatchExiv2Errors() org.kde.kdegraphics.gwenview.lib: Failed to read some meta info: No namespace info available for XMP prefix `stMfs'
+QWARN  : ImageMetaInfoModelTest::testCatchExiv2Errors() org.kde.kdegraphics.gwenview.lib: Failed to read some meta info: No namespace info available for XMP prefix `stMfs'
+PASS   : ImageMetaInfoModelTest::testCatchExiv2Errors()
+PASS   : ImageMetaInfoModelTest::cleanupTestCase()
+Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 1ms
+********* Finished testing of ImageMetaInfoModelTest *********
+<end of output>
+Test time =   0.13 sec
+----------------------------------------------------------
+Test Passed.
+"imagemetainfomodeltest" end time: Dec 08 09:36 CET
+"imagemetainfomodeltest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/15 Testing: cmsprofiletest
+13/15 Test: cmsprofiletest
+Command: "/home/codex/shared_projects/gwenview-ocr/build/bin/cmsprofiletest"
+Directory: /home/codex/shared_projects/gwenview-ocr/build/tests/auto
+"cmsprofiletest" start time: Dec 08 09:36 CET
+Output:
+----------------------------------------------------------
+********* Start testing of CmsProfileTest *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : CmsProfileTest::initTestCase()
+PASS   : CmsProfileTest::testLoadFromImageData(cms/colourTestFakeBRG.png)
+PASS   : CmsProfileTest::testLoadFromImageData(cms/colourTestsRGB.png)
+PASS   : CmsProfileTest::testLoadFromImageData(cms/Upper_Left.jpg)
+PASS   : CmsProfileTest::testLoadFromImageData(cms/Upper_Right.jpg)
+PASS   : CmsProfileTest::testLoadFromImageData(cms/Lower_Left.jpg)
+PASS   : CmsProfileTest::testLoadFromImageData(cms/Lower_Right.jpg)
+PASS   : CmsProfileTest::cleanupTestCase()
+Totals: 8 passed, 0 failed, 0 skipped, 0 blacklisted, 0ms
+********* Finished testing of CmsProfileTest *********
+<end of output>
+Test time =   0.13 sec
+----------------------------------------------------------
+Test Passed.
+"cmsprofiletest" end time: Dec 08 09:36 CET
+"cmsprofiletest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/15 Testing: recursivedirmodeltest
+14/15 Test: recursivedirmodeltest
+Command: "/home/codex/shared_projects/gwenview-ocr/build/bin/recursivedirmodeltest"
+Directory: /home/codex/shared_projects/gwenview-ocr/build/tests/auto
+"recursivedirmodeltest" start time: Dec 08 09:36 CET
+Output:
+----------------------------------------------------------
+********* Start testing of RecursiveDirModelTest *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : RecursiveDirModelTest::initTestCase()
+QWARN  : RecursiveDirModelTest::testBasic(empty_dir) QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-codex'
+PASS   : RecursiveDirModelTest::testBasic(empty_dir)
+PASS   : RecursiveDirModelTest::testBasic(images_only)
+QWARN  : RecursiveDirModelTest::testBasic(images_in_two_dirs) QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-codex'
+PASS   : RecursiveDirModelTest::testBasic(images_in_two_dirs)
+PASS   : RecursiveDirModelTest::testBasic(images_in_two_dirs_w_same_names)
+PASS   : RecursiveDirModelTest::testSetNewUrl()
+PASS   : RecursiveDirModelTest::cleanupTestCase()
+Totals: 7 passed, 0 failed, 0 skipped, 0 blacklisted, 2764ms
+********* Finished testing of RecursiveDirModelTest *********
+<end of output>
+Test time =   2.92 sec
+----------------------------------------------------------
+Test Passed.
+"recursivedirmodeltest" end time: Dec 08 09:36 CET
+"recursivedirmodeltest" time elapsed: 00:00:02
+----------------------------------------------------------
+
+15/15 Testing: contextmanagertest
+15/15 Test: contextmanagertest
+Command: "/home/codex/shared_projects/gwenview-ocr/build/bin/contextmanagertest"
+Directory: /home/codex/shared_projects/gwenview-ocr/build/tests/auto
+"contextmanagertest" start time: Dec 08 09:36 CET
+Output:
+----------------------------------------------------------
+********* Start testing of ContextManagerTest *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : ContextManagerTest::initTestCase()
+QWARN  : ContextManagerTest::testRemove() QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-codex'
+FAIL!  : ContextManagerTest::testRemove() Compared values are not the same
+   Actual   (currentIndex.row()): -1
+   Expected (1)                 : 1
+   Loc: [/home/codex/shared_projects/gwenview-ocr/gwenview/tests/auto/contextmanagertest.cpp(72)]
+PASS   : ContextManagerTest::cleanupTestCase()
+Totals: 2 passed, 1 failed, 0 skipped, 0 blacklisted, 131ms
+********* Finished testing of ContextManagerTest *********
+<end of output>
+Test time =   0.27 sec
+----------------------------------------------------------
+Test Failed.
+"contextmanagertest" end time: Dec 08 09:36 CET
+"contextmanagertest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 08 09:36 CET

@@ -1,0 +1,18 @@
+appstreamtest 1 0.0200202
+transformimageoperationtest 1 0.176286
+jpegcontenttest 1 0.148195
+thumbnailprovidertest 1 0.318255
+timeutilstest 1 1.34298
+placetreemodeltest 0 0
+urlutilstest 1 0.161573
+historymodeltest 1 0.13564
+importertest 1 0.233775
+sorteddirmodeltest 1 0.163748
+slidecontainerautotest 1 2.64581
+imagemetainfomodeltest 1 0.134999
+cmsprofiletest 1 0.131968
+recursivedirmodeltest 1 2.916
+contextmanagertest 0 0
+---
+placetreemodeltest
+contextmanagertest
