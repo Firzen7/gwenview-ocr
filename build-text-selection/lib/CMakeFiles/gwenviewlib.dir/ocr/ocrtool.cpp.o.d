@@ -966,6 +966,7 @@ lib/CMakeFiles/gwenviewlib.dir/ocr/ocrtool.cpp.o: \
  /usr/include/tesseract/unichar.h /usr/include/memory.h \
  /usr/include/c++/14/set /usr/include/c++/14/bits/stl_set.h \
  /usr/include/c++/14/bits/stl_multiset.h /usr/include/tesseract/version.h \
+ /usr/include/tesseract/ocrclass.h \
  /home/codex/shared_projects/gwenview-ocr/build-text-selection/lib/gwenviewlib_autogen/include/moc_ocrtool.cpp \
  /home/codex/shared_projects/gwenview-ocr/build-text-selection/lib/gwenviewlib_autogen/include/../../../../gwenview/lib/ocr/ocrtool.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qtmochelpers.h

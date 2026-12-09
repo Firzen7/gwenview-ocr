@@ -708,6 +708,9 @@ app/CMakeFiles/gwenview.dir/imageopscontextmanageritem.cpp.o: \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/fullscreenbackground.h \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/documentview/documentview.h \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/print/printoptionspage.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QTimer \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qtimer.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qbasictimer.h \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/ocr/ocrtool.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QFutureWatcher \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qfuturewatcher.h \
@@ -728,6 +731,24 @@ app/CMakeFiles/gwenview.dir/imageopscontextmanageritem.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qrunnable.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qexception.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qpromise.h \
+ /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/semanticinfo/sorteddirmodel.h \
+ /usr/include/KF6/KIOFileWidgets/KDirSortFilterProxyModel \
+ /usr/include/KF6/KIOFileWidgets/kdirsortfilterproxymodel.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QFileInfo \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qfileinfo.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qfile.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qdatetime.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qtimezone.h \
+ /usr/include/KF6/KItemViews/KCategorizedSortFilterProxyModel \
+ /usr/include/KF6/KItemViews/kcategorizedsortfilterproxymodel.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/QSortFilterProxyModel \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qsortfilterproxymodel.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qabstractproxymodel.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qabstractitemmodel.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qregularexpression.h \
+ /usr/include/KF6/KItemViews/kitemviews_export.h \
+ /usr/include/KF6/KItemViews/kitemviews_version.h \
+ /usr/include/KF6/KIOFileWidgets/kiofilewidgets_export.h \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/redeyereduction/redeyereductiontool.h \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/resize/resizeimagedialog.h \
  /home/codex/shared_projects/gwenview-ocr/gwenview/app/../lib/resize/resizeimageoperation.h \
