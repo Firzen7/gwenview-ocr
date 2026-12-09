@@ -29,24 +29,33 @@ This build adds continuous text selection in reading order, optional automatic r
 
 ## Packages
 
-The experimental release is **26.07.70-ocr**. The current packages use version **4:26.07.70+2-ocr** and restore fullscreen double-click and panning at 100% zoom outside recognized text. Choose the **amd64** package for your distribution. Installing it upgrades an existing Gwenview installation in place.
+The experimental release is **26.07.70-ocr**. The current packages use version **4:26.07.70+3-ocr**. They hide OCR progress in fullscreen, prefetch OCR results for nearby images when automatic recognition is on, and make recognized text easier to select. Choose the **amd64** package for your distribution. Installing it upgrades an existing Gwenview installation in place.
 
-- [Debian 13](packages/debian-13/gwenview_26.07.70+2-ocr_amd64.deb)
-- [Ubuntu 26.04](packages/ubuntu-26.04/gwenview_26.07.70+2-ocr_amd64.deb)
-- [Corresponding source for both packages](packages/source/gwenview_26.07.70+2-ocr_source.tar.xz)
+- [Debian 13](packages/debian-13/debian_gwenview_26.07.70+3-ocr_amd64.deb)
+- [Ubuntu 26.04](packages/ubuntu-26.04/ubuntu_gwenview_26.07.70+3-ocr_amd64.deb)
 - [SHA-256 checksums](packages/SHA256SUMS)
 
 From the directory containing the downloaded package, run:
 
 ```bash
-sudo apt install ./gwenview_26.07.70+2-ocr_amd64.deb
+# Debian 13
+sudo apt install ./debian_gwenview_26.07.70+3-ocr_amd64.deb
+
+# Ubuntu 26.04
+sudo apt install ./ubuntu_gwenview_26.07.70+3-ocr_amd64.deb
 ```
 
-The source archive contains the full modified Gwenview source and Debian build
-files. To rebuild on the target distribution, install the build dependencies
-listed in `debian/control` and run `dpkg-buildpackage -us -uc -b` from the
-extracted source directory. Source archives are also available for
-[4:26.07.70+1-ocr](packages/source/gwenview_26.07.70+1-ocr_source.tar.xz) and
+The Debian source package is shared by both builds. Download all three files into the same directory.
+
+- [Source descriptor (.dsc)](packages/source/gwenview_26.07.70+3-ocr.dsc)
+- [Modified Gwenview source (.orig.tar.xz)](packages/source/gwenview_26.07.70+3.orig.tar.xz)
+- [Debian build files (.debian.tar.xz)](packages/source/gwenview_26.07.70+3-ocr.debian.tar.xz)
+
+Extract it with `dpkg-source -x gwenview_26.07.70+3-ocr.dsc`. To build on the target distribution, install the build dependencies listed in `debian/control` and run `dpkg-buildpackage -us -uc -b` from the extracted directory.
+
+Source archives are also available for
+[4:26.07.70+2-ocr](packages/source/gwenview_26.07.70+2-ocr_source.tar.xz),
+[4:26.07.70+1-ocr](packages/source/gwenview_26.07.70+1-ocr_source.tar.xz), and
 [4:26.07.70-ocr](packages/source/gwenview_26.07.70-ocr_source.tar.xz).
 
 The packages use distribution builds of Tesseract and Leptonica. Their source
