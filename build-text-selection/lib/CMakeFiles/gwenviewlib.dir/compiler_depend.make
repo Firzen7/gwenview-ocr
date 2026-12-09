@@ -1042,6 +1042,7 @@ lib/gwenviewlib_autogen/timestamp: config-gwenview.h \
   /usr/share/cmake-3.31/Modules/exportheader.cmake.in
 
 lib/CMakeFiles/gwenviewlib.dir/about.cpp.o: /home/codex/shared_projects/gwenview-ocr/gwenview/lib/about.cpp \
+  config-gwenview.h \
   lib/gwenview_version.h \
   lib/gwenviewlib_export.h \
   /home/codex/shared_projects/gwenview-ocr/gwenview/lib/about.h \
