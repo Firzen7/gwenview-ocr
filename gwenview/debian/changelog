@@ -1,0 +1,26 @@
+gwenview (4:26.07.70+3-ocr) experimental; urgency=medium
+
+  * Hide OCR progress in fullscreen to keep the image size steady.
+  * Prefetch OCR results for nearby images with priority for the current image.
+  * Enlarge text selection targets with padding that stays consistent when zooming.
+
+ -- Gwenview OCR contributors <noreply@openai.com>  Wed, 09 Dec 2026 08:28:32 +0000
+
+gwenview (4:26.07.70+2-ocr) experimental; urgency=medium
+
+  * Restore fullscreen and panning gestures outside recognized text.
+
+ -- Gwenview OCR contributors <noreply@openai.com>  Tue, 08 Dec 2026 19:53:50 +0000
+
+gwenview (4:26.07.70+1-ocr) experimental; urgency=medium
+
+  * Include the GPLv3 text and the dated modification and attribution notice.
+  * Show GPLv3 in the About dialog for the OCR-enabled build.
+
+ -- Gwenview OCR contributors <noreply@openai.com>  Tue, 08 Dec 2026 14:00:00 +0000
+
+gwenview (4:26.07.70-ocr) experimental; urgency=medium
+
+  * Experimental Gwenview build with locally processed text recognition.
+
+ -- Gwenview OCR contributors <noreply@openai.com>  Tue, 08 Dec 2026 12:00:00 +0000

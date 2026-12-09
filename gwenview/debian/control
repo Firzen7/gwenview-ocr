@@ -1,0 +1,46 @@
+Source: gwenview
+Section: graphics
+Priority: optional
+Maintainer: Gwenview OCR contributors <noreply@openai.com>
+Build-Depends: cmake,
+               debhelper-compat (= 13),
+               extra-cmake-modules (>= 6.9),
+               libexiv2-dev,
+               libjpeg-dev,
+               libkcolorpicker-qt6-dev,
+               libkf6crash-dev,
+               libkf6guiaddons-dev,
+               libkf6i18n-dev,
+               libkf6iconthemes-dev,
+               libkf6itemmodels-dev,
+               libkf6kio-dev,
+               libkf6notifications-dev,
+               libkf6parts-dev,
+               libkf6widgetsaddons-dev,
+               libkf6windowsystem-dev,
+               libkimageannotator-qt6-dev,
+               liblcms2-dev,
+               libleptonica-dev,
+               libpng-dev,
+               libtesseract-dev,
+               libwayland-dev,
+               libx11-dev,
+               pkgconf,
+               qt6-base-dev,
+               qt6-base-private-dev,
+               qt6-multimedia-dev,
+               qt6-svg-dev,
+               qt6-wayland-dev,
+               wayland-protocols
+Rules-Requires-Root: no
+Standards-Version: 4.7.2
+Homepage: https://apps.kde.org/gwenview/
+
+Package: gwenview
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, kio6, kimageformat6-plugins, tesseract-ocr-eng
+Recommends: gwenview-doc, qt6-image-formats-plugins, qt6-wayland, tesseract-ocr-ces, tesseract-ocr-rus
+Description: KDE image viewer with experimental text recognition
+ Gwenview is a fast and easy-to-use image viewer for KDE. This experimental
+ build adds local OCR with selectable text and support for the primary
+ selection and regular clipboard.

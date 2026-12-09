@@ -27,6 +27,25 @@ This build adds continuous text selection in reading order, optional automatic r
 2. Drag across the text or double-click a word, then press **Ctrl+C**. On desktops with primary selection support, you can also middle-click in another app to paste the selection directly.
 3. Use **Settings → Configure Gwenview → Image View** to select installed **OCR languages** or turn on **Automatically recognize text in images**. Automatic recognition is off by default.
 
+## Building from a clone
+
+The editable source is in [gwenview/](gwenview), including the [package build dependencies](gwenview/debian/control). On Debian 13 or Ubuntu 26.04, run these commands from the repository root.
+
+```bash
+sudo apt-get install build-essential dpkg-dev
+sudo apt-get build-dep ./gwenview
+
+cmake -S gwenview -B ../gwenview-ocr-build \
+  -DCMAKE_BUILD_TYPE=Debug \
+  -DGWENVIEW_VERSION_SUFFIX=-ocr \
+  -DGWENVIEW_DISTRIBUTION_GPLV3=ON \
+  -DCMAKE_DISABLE_FIND_PACKAGE_KF6DocTools=ON
+cmake --build ../gwenview-ocr-build --parallel
+../gwenview-ocr-build/bin/gwenview
+```
+
+To build a local `.deb`, run `dpkg-buildpackage -us -uc -b` from `gwenview/` on the target distribution.
+
 ## Packages
 
 The experimental release is **26.07.70-ocr**. The current packages use version **4:26.07.70+3-ocr**. They hide OCR progress in fullscreen, prefetch OCR results for nearby images when automatic recognition is on, and make recognized text easier to select. Choose the **amd64** package for your distribution. Installing it upgrades an existing Gwenview installation in place.
